@@ -1,0 +1,12 @@
+[submodule "PURE"]
+	path = PURE
+	url = git@github.com:CS-Kmkm/PURE.git
+[submodule "PL-Marker"]
+	path = PL-Marker
+	url = git@github.com:CS-Kmkm/PL-Marker.git
+[submodule "HGERE"]
+	path = HGERE
+	url = git@github.com:CS-Kmkm/HGERE.git
+[submodule "gsap-ner"]
+	path = gsap-ner
+	url = git@github.com:CS-Kmkm/gsap-ner.git
